@@ -11,8 +11,8 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.15"
 dependencies = [
-    "httpx==0.28.1",
-    "pydantic==2.14.3",
+    "httpx==0.29.0",
+    "pydantic==2.14.4",
     # База часовых поясов для Europe/Moscow: в slim-образе и на Windows
     # системной может не быть.
     "tzdata==2026.6",
@@ -20,15 +20,15 @@ dependencies = [
 
 [project.optional-dependencies]
 server = [
-    "fastapi==0.162.7",
-    "uvicorn==0.54.0",
+    "fastapi==0.170.1",
+    "uvicorn==0.58.0",
 ]
 # Тесты и линтер. Отдельно от сборки: twine тянет cryptography/cffi, которые
 # на пре-релизе Python ещё не собираются (CI, задача test-next).
 test = [
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
-    "ruff==0.17.5",
+    "ruff==0.17.8",
 ]
 dev = [
     "diarysdk[test]",
